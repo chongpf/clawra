@@ -1,0 +1,16 @@
+{
+  "name": "clawra-selfie",
+  "version": "2.0.0",
+  "description": "Generate photos and videos using Volcengine",
+  "scripts": {},
+  "keywords": [
+    "openclaw",
+    "skill",
+    "image",
+    "video"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.3.3"
+  }
+}
